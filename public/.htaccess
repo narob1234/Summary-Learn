@@ -1,0 +1,7 @@
+RewriteEngine On
+
+# /print/<slug>
+RewriteRule ^print/([^/]+)/?$ lesson-print.php?slug=$1 [L,QSA]
+
+# /stats
+RewriteRule ^stats/?$ stats.php [L,QSA]
